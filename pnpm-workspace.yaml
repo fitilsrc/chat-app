@@ -1,0 +1,9 @@
+allowBuilds:
+  '@clerk/shared': true
+  browser-tabs-lock: true
+  bufferutil: true
+  core-js: true
+  supabase: true
+  utf-8-validate: true
+overrides:
+  lightningcss: 1.30.1

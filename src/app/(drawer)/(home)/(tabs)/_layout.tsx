@@ -12,15 +12,15 @@ export default function TabsLayout() {
     >
       <Tabs.Screen name="chats" options={{
         title: "Chats",
-        tabBarIcon: ({ color, size }) => (<Ionicons name="chatbox" color={color} size={size} />)
+        tabBarIcon: ({ color, size }) => (<Ionicons name="chatbox" color={color as string} size={size} />)
       }} />
       <Tabs.Screen name="settings" options={{
         title: "Settings",
-        tabBarIcon: ({ color, size }) => (<Ionicons name="settings" color={color} size={size} />)
+        tabBarIcon: ({ color, size }) => (<Ionicons name="settings" color={color as string} size={size} />)
       }} />
       <Tabs.Screen name="search" options={{
         title: "Search",
-        tabBarIcon: ({ color, size }) => (<Ionicons name="search" color={color} size={size} />)
+        tabBarIcon: ({ color, size }) => (<Ionicons name="search" color={color as string} size={size} />)
       }} />
     </Tabs>
   );
